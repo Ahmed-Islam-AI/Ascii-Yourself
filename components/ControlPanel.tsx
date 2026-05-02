@@ -9,11 +9,11 @@ interface ControlPanelProps {
 }
 
 export const ControlPanel: React.FC<ControlPanelProps> = ({ options, setOptions }) => {
-  const handleChange = (key: keyof AsciiOptions, value: any) => {
+  const handleChange = (key: keyof AsciiOptions, value: AsciiOptions[keyof AsciiOptions]) => {
     setOptions(prev => ({ ...prev, [key]: value }));
   };
 
-  const handleModeChange = (key: keyof AsciiOptions, value: any) => {
+  const handleModeChange = (key: keyof AsciiOptions, value: AsciiOptions[keyof AsciiOptions]) => {
       playButtonSound();
       handleChange(key, value);
   }

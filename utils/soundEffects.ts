@@ -168,7 +168,7 @@ export const playAnalysisStartSound = async () => {
             osc.stop(t + i * 0.06 + 0.04);
         }
     } catch (e) { console.error(e); }
-}
+};
 
 export const playAnalysisCompleteSound = async () => {
     try {
@@ -196,7 +196,7 @@ export const playAnalysisCompleteSound = async () => {
             osc.stop(t + i * 0.06 + 0.5);
         });
     } catch (e) { console.error(e); }
-}
+};
 
 export const playButtonSound = async () => {
     try {
@@ -217,4 +217,4 @@ export const playButtonSound = async () => {
         osc.start();
         osc.stop(ctx.currentTime + 0.05);
     } catch (e) {}
-}
+};

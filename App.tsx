@@ -14,7 +14,6 @@ const App: React.FC = () => {
     contrast: 1.0,
     colorMode: 'matrix',
     density: 'complex',
-    resolution: 0.2, // Factor of window size
   });
 
   const [isAnalyzing, setIsAnalyzing] = useState(false);

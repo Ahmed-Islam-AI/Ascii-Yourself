@@ -4,7 +4,6 @@ export interface AsciiOptions {
   contrast: number;
   colorMode: 'matrix' | 'bw' | 'color' | 'retro';
   density: 'simple' | 'complex' | 'binary' | 'blocks';
-  resolution: number; // Downscaling factor (0.1 - 1.0)
 }
 
 export interface AnalysisResult {
